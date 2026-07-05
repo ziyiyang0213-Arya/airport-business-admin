@@ -1,0 +1,17 @@
+{
+  "builds": [
+    {
+      "src": "airport-admin/**",
+      "use": "@vercel/static-build",
+      "config": {
+        "distDir": "airport-admin"
+      }
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/airport-admin/$1"
+    }
+  ]
+}
